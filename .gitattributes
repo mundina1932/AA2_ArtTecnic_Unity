@@ -35,3 +35,5 @@
 # Datos binarios de Unity
 LightingData.asset filter=lfs diff=lfs merge=lfs -text
 Terrain*.asset filter=lfs diff=lfs merge=lfs -text
+# Paquetes de Unity
+*.unitypackage filter=lfs diff=lfs merge=lfs -text

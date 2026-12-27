@@ -137,10 +137,9 @@ crashlytics-build.properties
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
 
-# Asset Store: "Forest Environment - Dynamic Nature" (NatureManufacture, id 150668).
-# Su licencia no permite redistribuirlo en un repo publico: importarlo desde el Package Manager.
-/[Aa]ssets/NatureManufacture Assets/
-/[Aa]ssets/NatureManufacture Assets.meta
+# Paquete del Asset Store incluido: mantener este repo PRIVADO.
+!/[Aa]ssets/NatureManufacture Assets/**/*.unitypackage
+!/[Aa]ssets/NatureManufacture Assets/**/*.unitypackage.meta
 
 # JetBrains
 .idea/
